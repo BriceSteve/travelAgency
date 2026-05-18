@@ -1,0 +1,32 @@
+body {
+    cursor: none;
+  }
+  
+  /* Style du curseur personnalisé */
+  .custom-cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    background-color: #007bff;
+    border-radius: 50%;
+    pointer-events: none; /* Empêche le curseur d'interférer avec les clics */
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease, width 0.2s ease, height 0.2s ease, background-color 0.2s ease;
+  }
+  
+  /* Style du curseur lorsqu'il survole un élément interactif */
+  .custom-cursor.hovering {
+    width: 40px;
+    height: 40px;
+    background-color: #ff5722;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1);opacity: 0.9; }
+    50% { transform: scale(1.2); opacity:0.5}
+    100% { transform: scale(1); opacity:0.8 }
+  }
+
+  .custom-cursor {
+    animation: pulse 1s infinite;
+  }

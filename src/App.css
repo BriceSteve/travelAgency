@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@media (width <= 856px) {
+  .nav {
+    padding-inline: 35px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+}
+.HeroSection {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.1), #333), url("../images/img1.jpg");
+  background-size: cover;
+  background-position: 50% 50%;
+}
+/*@media ( width <= 768px) {
+   .contact{
+    background: crimson;
+    width: 100%;
+   }
+    w-[clamp(500px,70%,1000px)]
+  } */
+
+section.HeroSection h2 {
+  -webkit-text-stroke: 2px rgb(201, 200, 200);
+}
+
+* {
+  font-family: Roboto, Helvetica, sans-serif;
+}
+
+section.HeroSection .po p {
+  line-height: -1px;
+}
+
+body {
+  background-color: #111;
+}
+
+@media (width <=756px) {
+  .propos-content {
+    flex-direction: column;
+    padding-top: 220px;
+  }
+
+  .container-img {
+    width: 100%;
+  }
+
+  .right {
+    width: 100%;
+  }
+}
+
+.propos {
+  top: calc(-45% + 17px);
+  left: 10px;
+}
+
+.container-img {
+  box-shadow:
+    -10px 15px 2px #29d9d5,
+    3px -5px 12px #29d9d5;
+}
+
+.propos::after {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: -10px;
+  width: 4px;
+  height: 23px;
+  background: white;
+}
+.div-img:hover {
+  box-shadow: 0 0 10px #29d9d5;
+  transition-duration: 0.5s;
+}
+.div-img:hover .img-text {
+  transition-duration: 0.5s;
+  transform: translateX(-100%);
+}
+.img-text {
+  transition-duration: 0.3s;
+}
+
+.container-destination {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+}
+.destination {
+  z-index: 12;
+  top: -100px;
+  left: calc(14% - 16px);
+}
+
+.destination::after {
+  position: absolute;
+  content: "";
+  top: 0;
+  left: -10px;
+  width: 4px;
+  height: 23px;
+  background: white;
+}
+
+@media (width <=344px) {
+  .destination {
+    top: -60px;
+    background: #940c0c;
+  }
+}

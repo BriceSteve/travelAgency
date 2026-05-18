@@ -1,0 +1,151 @@
+body {
+  font-family: sans-serif;
+  background: #222;
+  /* apres un peu enlever ca*/
+}
+
+header {
+  background: #733abe;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 3px solid rgb(11, 11, 193);
+}
+
+.logo {
+  position: relative;
+  font-size: 30px;
+  font-weight: 800;
+  color: #dd550c;
+  text-transform: uppercase;
+}
+ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+}
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #f1f1f1;
+  padding: 12px 0;
+  font-weight: 600;
+  transition: 0.3s;
+}
+ul li a:hover {
+  background: #01cd67;
+}
+
+section h1 {
+  font-family: bansat;
+  text-align: center;
+  margin-top: 220px;
+  font-size: 40px;
+  font-weight: 800;
+  color: transparent;
+  background-clip: text;
+  background-image: linear-gradient(
+    rgb(7, 224, 7) 10%,
+    rgb(236, 13, 166),
+    rgb(255, 242, 0),
+    #1308a4
+  );
+}
+
+#button {
+  display: none;
+}
+
+@media (max-width: 868px) {
+  body {
+    position: relative;
+  }
+  #button {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    display: block;
+    height: 47px;
+    position: fixed;
+    top: 5px;
+    z-index: 1000;
+    right: 17px;
+    width: 47px;
+  }
+
+  ul.stevo {
+    transform: translateY(-100%);
+    background: #06bb3f;
+    height: 100vh;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: transparent;
+    backdrop-filter: blur(4px);
+    transition: 0.35s;
+  }
+  ul li {
+    margin-top: 20px;
+  }
+
+  ul li a {
+    border-radius: 8px;
+    padding: 12px 18px;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo {
+    margin-left: 54px;
+  }
+
+  #button::after {
+    content: "";
+    position: absolute;
+    height: 4px;
+    width: 100%;
+    background: #000;
+    top: 6px;
+    left: 0;
+    box-shadow: 0 12px 0 #000;
+    transition: 0.3s;
+  }
+
+  #button::before {
+    transition: 0.3s;
+    content: "";
+    position: absolute;
+    height: 4px;
+    width: 100%;
+    background: #000;
+    bottom: 14px;
+    left: 0;
+  }
+
+  #button:active::after {
+    transform: rotate(-85deg);
+    box-shadow: 0 0 1px transparent;
+  }
+
+  #button:active::before {
+    transform: rotate(85deg);
+  }
+
+  .stevo.active {
+    transform: translateY(0);
+  }
+}
